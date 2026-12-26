@@ -1,0 +1,10 @@
+{
+  "id": "sectl.secrandom",
+  "name": "SecRandom 闪抽",
+  "version": "1.0.0",
+  "api_version": ">=0.7.0,<0.8.0",
+  "entry": "main.py",
+  "author": "SECTL",
+  "description": "从组件栏发起一次 SecRandom 闪抽，沿用当前名单、限制和通知设置。",
+  "license": "GPL-3.0-only"
+}
